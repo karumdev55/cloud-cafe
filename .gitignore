@@ -1,0 +1,11 @@
+# Node
+node_modules/
+.npm/
+# OS
+.DS_Store
+Thumbs.db
+# Env
+.env
+# CDK/Build
+cdk.out/
+dist/

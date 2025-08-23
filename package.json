@@ -1,0 +1,42 @@
+{
+  "name": "cloud-cafe",
+  "version": "1.0.0",
+  "description": "Small SaaS backend to learn AWS the right way.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint . --ext .js,.mjs",
+    "format": "prettier --write .",
+    "check": "npm run lint && prettier --check .",
+    "prepare": "husky install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karumdev55/cloud-cafe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/karumdev55/cloud-cafe/issues"
+  },
+  "homepage": "https://github.com/karumdev55/cloud-cafe#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.34.0",
+    "eslint": "9.34.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-import": "2.32.0",
+    "husky": "9.1.7",
+    "lint-staged": "16.1.5",
+    "prettier": "3.6.2"
+  },
+  "lint-staged": {
+    "*": {
+      "{js,mjs,json,md}": "prettier --write"
+    }
+  }
+}

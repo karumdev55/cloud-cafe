@@ -1,0 +1,11 @@
+{
+"name": "cloud-cafe-menu",
+"version": "0.1.0",
+"type": "module",
+"main": "src/index.mjs",
+"private": true,
+"scripts": {
+"lint": "eslint src --ext .mjs",
+"format": "prettier --write src"
+}
+}
